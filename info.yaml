@@ -48,7 +48,7 @@ pinout:
   uio[2]: "spi_miso"
   uio[3]: "spi_sclk"
   uio[4]: ""
-  uio[5]: "reset"
+  uio[5]: ""
   uio[6]: "write_protect"
   uio[7]: "hold"
 
