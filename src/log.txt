@@ -1,0 +1,381 @@
+Info: constraining clock net 'clk' to 50.00 MHz
+
+Info: Logic utilisation before packing:
+Info:     Total LUT4s:        50/24288     0%
+Info:         logic LUTs:     18/24288     0%
+Info:         carry LUTs:     32/24288     0%
+Info:           RAM LUTs:      0/ 3036     0%
+Info:          RAMW LUTs:      0/ 6072     0%
+
+Info:      Total DFFs:        56/24288     0%
+
+Info: Packing IOs..
+Info: pin 'pi_sclk$tr_io' constrained to Bel 'X0/Y14/PIOB'.
+Info: pin 'pi_mosi$tr_io' constrained to Bel 'X0/Y26/PIOB'.
+Info: pin 'pi_miso$tr_io' constrained to Bel 'X0/Y23/PIOA'.
+Info: pin 'pi_ce0$tr_io' constrained to Bel 'X0/Y20/PIOB'.
+Info: pin 'led[4]$tr_io' constrained to Bel 'X62/Y0/PIOA'.
+Info: pin 'led[3]$tr_io' constrained to Bel 'X60/Y0/PIOB'.
+Info: pin 'led[2]$tr_io' constrained to Bel 'X58/Y0/PIOB'.
+Info: pin 'led[1]$tr_io' constrained to Bel 'X72/Y2/PIOD'.
+Info: pin 'led[0]$tr_io' constrained to Bel 'X62/Y0/PIOB'.
+Info: pin 'clk$tr_io' constrained to Bel 'X0/Y26/PIOC'.
+Info: pin 'button[1]$tr_io' constrained to Bel 'X15/Y0/PIOA'.
+Info: pin 'button[0]$tr_io' constrained to Bel 'X11/Y0/PIOA'.
+Info: Packing constants..
+Info: Packing carries...
+Info: Packing LUTs...
+Info: Packing LUT5-7s...
+Info: Packing FFs...
+Info:     41 FFs paired with LUTs.
+Info: Generating derived timing constraints...
+Info: Promoting globals...
+Info:     promoting clock net clk$TRELLIS_IO_IN to global network
+Info:     promoting clock net clk_count[24] to global network
+Info: Checksum: 0x3b23b908
+
+Info: Device utilisation:
+Info: 	          TRELLIS_IO:      12/    197     6%
+Info: 	                DCCA:       2/     56     3%
+Info: 	              DP16KD:       0/     56     0%
+Info: 	          MULT18X18D:       0/     28     0%
+Info: 	              ALU54B:       0/     14     0%
+Info: 	             EHXPLLL:       0/      2     0%
+Info: 	             EXTREFB:       0/      1     0%
+Info: 	                DCUA:       0/      1     0%
+Info: 	           PCSCLKDIV:       0/      2     0%
+Info: 	             IOLOGIC:       0/    128     0%
+Info: 	            SIOLOGIC:       0/     69     0%
+Info: 	                 GSR:       0/      1     0%
+Info: 	               JTAGG:       0/      1     0%
+Info: 	                OSCG:       0/      1     0%
+Info: 	               SEDGA:       0/      1     0%
+Info: 	                 DTR:       0/      1     0%
+Info: 	             USRMCLK:       0/      1     0%
+Info: 	             CLKDIVF:       0/      4     0%
+Info: 	           ECLKSYNCB:       0/     10     0%
+Info: 	             DLLDELD:       0/      8     0%
+Info: 	              DDRDLL:       0/      4     0%
+Info: 	             DQSBUFM:       0/      8     0%
+Info: 	     TRELLIS_ECLKBUF:       0/      8     0%
+Info: 	        ECLKBRIDGECS:       0/      2     0%
+Info: 	                DCSC:       0/      2     0%
+Info: 	          TRELLIS_FF:      56/  24288     0%
+Info: 	        TRELLIS_COMB:      60/  24288     0%
+Info: 	        TRELLIS_RAMW:       0/   3036     0%
+
+Info: Placed 12 cells based on constraints.
+Info: Creating initial analytic placement for 36 cells, random placement wirelen = 2350.
+Info:     at initial placer iter 0, wirelen = 128
+Info:     at initial placer iter 1, wirelen = 115
+Info:     at initial placer iter 2, wirelen = 113
+Info:     at initial placer iter 3, wirelen = 113
+Info: Running main analytical placer, max placement attempts per cell = 10000.
+Info:     at iteration #1, type ALL: wirelen solved = 113, spread = 160, legal = 202; time = 0.01s
+Info:     at iteration #2, type ALL: wirelen solved = 116, spread = 177, legal = 228; time = 0.00s
+Info:     at iteration #3, type ALL: wirelen solved = 125, spread = 170, legal = 203; time = 0.00s
+Info:     at iteration #4, type ALL: wirelen solved = 126, spread = 165, legal = 188; time = 0.00s
+Info:     at iteration #5, type ALL: wirelen solved = 128, spread = 186, legal = 229; time = 0.00s
+Info:     at iteration #6, type ALL: wirelen solved = 135, spread = 180, legal = 212; time = 0.00s
+Info:     at iteration #7, type ALL: wirelen solved = 135, spread = 161, legal = 187; time = 0.00s
+Info:     at iteration #8, type ALL: wirelen solved = 130, spread = 173, legal = 219; time = 0.00s
+Info:     at iteration #9, type ALL: wirelen solved = 140, spread = 184, legal = 206; time = 0.00s
+Info:     at iteration #10, type ALL: wirelen solved = 143, spread = 177, legal = 206; time = 0.00s
+Info:     at iteration #11, type ALL: wirelen solved = 147, spread = 190, legal = 222; time = 0.00s
+Info:     at iteration #12, type ALL: wirelen solved = 146, spread = 172, legal = 213; time = 0.00s
+Info: HeAP Placer Time: 0.05s
+Info:   of which solving equations: 0.01s
+Info:   of which spreading cells: 0.01s
+Info:   of which strict legalisation: 0.00s
+
+Info: Running simulated annealing placer for refinement.
+Info:   at iteration #1: temp = 0.000000, timing cost = 12, wirelen = 187
+Info:   at iteration #5: temp = 0.000000, timing cost = 6, wirelen = 162
+Info:   at iteration #6: temp = 0.000000, timing cost = 4, wirelen = 164 
+Info: SA placement time 0.01s
+
+Info: Max frequency for clock     '$glbnet$clk_count[24]': 470.37 MHz (PASS at 12.00 MHz)
+Info: Max frequency for clock '$glbnet$clk$TRELLIS_IO_IN': 352.61 MHz (PASS at 50.00 MHz)
+
+Info: Max delay <async>                           -> posedge $glbnet$clk$TRELLIS_IO_IN: 5.38 ns
+Info: Max delay posedge $glbnet$clk$TRELLIS_IO_IN -> <async>                          : 3.00 ns
+Info: Max delay posedge $glbnet$clk_count[24]     -> <async>                          : 2.29 ns
+
+Info: Slack histogram:
+Info:  legend: * represents 1 endpoint(s)
+Info:          + represents [1,1) endpoint(s)
+Info: [ 17164,  20435) |************************************************************ 
+Info: [ 20435,  23706) | 
+Info: [ 23706,  26977) | 
+Info: [ 26977,  30248) | 
+Info: [ 30248,  33519) | 
+Info: [ 33519,  36790) | 
+Info: [ 36790,  40061) | 
+Info: [ 40061,  43332) | 
+Info: [ 43332,  46603) | 
+Info: [ 46603,  49874) | 
+Info: [ 49874,  53145) | 
+Info: [ 53145,  56416) | 
+Info: [ 56416,  59687) | 
+Info: [ 59687,  62958) | 
+Info: [ 62958,  66229) | 
+Info: [ 66229,  69500) | 
+Info: [ 69500,  72771) | 
+Info: [ 72771,  76042) | 
+Info: [ 76042,  79313) | 
+Info: [ 79313,  82584) |****+
+Info: Checksum: 0xb0b0a602
+Info: Routing globals...
+Info:     routing clock net $glbnet$clk_count[24] using global 0
+Info:     routing clock net $glbnet$clk$TRELLIS_IO_IN using global 1
+
+Info: Routing..
+Info: Setting up routing queue.
+Info: Routing 207 arcs.
+Info:            |   (re-)routed arcs  |   delta    | remaining|       time spent     |
+Info:    IterCnt |  w/ripup   wo/ripup |  w/r  wo/r |      arcs| batch(sec) total(sec)|
+Info:        222 |       15        187 |   15   187 |         0|       0.03       0.03|
+Info: Routing complete.
+Info: Router1 time 0.03s
+Info: Checksum: 0x8839e689
+
+Info: Critical path report for clock '$glbnet$clk_count[24]' (posedge -> posedge):
+Info:       type curr  total name
+Info:   clk-to-q  0.52  0.52 Source led_TRELLIS_FF_Q_3.Q
+Info:    routing  0.88  1.41 Net led[0]$TRELLIS_IO_OUT (61,3) -> (61,2)
+Info:                          Sink led_TRELLIS_FF_Q_DI_CCU2C_S1_1$CCU2_COMB0.B
+Info:                          Defined in:
+Info:                               top.v:10.23-10.26
+Info:      logic  0.45  1.85 Source led_TRELLIS_FF_Q_DI_CCU2C_S1_1$CCU2_COMB0.FCO
+Info:    routing  0.00  1.85 Net led_TRELLIS_FF_Q_DI_CCU2C_S1_1$CCU2_FCI_INT (61,2) -> (61,2)
+Info:                          Sink led_TRELLIS_FF_Q_DI_CCU2C_S1_1$CCU2_COMB1.FCI
+Info:      logic  0.00  1.85 Source led_TRELLIS_FF_Q_DI_CCU2C_S1_1$CCU2_COMB1.FCO
+Info:    routing  0.00  1.85 Net led_TRELLIS_FF_Q_DI_CCU2C_S1_1_COUT (61,2) -> (61,2)
+Info:                          Sink led_TRELLIS_FF_Q_DI_CCU2C_S1$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               top.v:22.44-22.51
+Info:                               /home/kai/other-applications/oss-cad-suite/lib/../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               /home/kai/other-applications/oss-cad-suite/lib/../share/yosys/lattice/ccu2c_sim.vh:9.9-9.13
+Info:      logic  0.07  1.92 Source led_TRELLIS_FF_Q_DI_CCU2C_S1$CCU2_COMB0.FCO
+Info:    routing  0.00  1.92 Net led_TRELLIS_FF_Q_DI_CCU2C_S1$CCU2_FCI_INT (61,2) -> (61,2)
+Info:                          Sink led_TRELLIS_FF_Q_DI_CCU2C_S1$CCU2_COMB1.FCI
+Info:      logic  0.00  1.92 Source led_TRELLIS_FF_Q_DI_CCU2C_S1$CCU2_COMB1.FCO
+Info:    routing  0.00  1.92 Net led_TRELLIS_FF_Q_DI_CCU2C_S1_COUT (61,2) -> (61,2)
+Info:                          Sink led_TRELLIS_FF_Q_DI_CCU2C_S0$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               top.v:22.44-22.51
+Info:                               /home/kai/other-applications/oss-cad-suite/lib/../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               /home/kai/other-applications/oss-cad-suite/lib/../share/yosys/lattice/ccu2c_sim.vh:9.9-9.13
+Info:      logic  0.44  2.37 Source led_TRELLIS_FF_Q_DI_CCU2C_S0$CCU2_COMB0.F
+Info:    routing  0.13  2.50 Net led_TRELLIS_FF_Q_DI[4] (61,2) -> (61,2)
+Info:                          Sink led_TRELLIS_FF_Q_1.DI
+Info:                          Defined in:
+Info:                               top.v:22.44-22.51
+Info:                               /home/kai/other-applications/oss-cad-suite/lib/../share/yosys/lattice/arith_map_ccu2c.v:34.26-34.27
+Info:      setup  0.00  2.50 Source led_TRELLIS_FF_Q_1.DI
+Info: 1.49 ns logic, 1.01 ns routing
+
+Info: Critical path report for clock '$glbnet$clk$TRELLIS_IO_IN' (posedge -> posedge):
+Info:       type curr  total name
+Info:   clk-to-q  0.52  0.52 Source clk_count_TRELLIS_FF_Q_3.Q
+Info:    routing  0.98  1.50 Net clk_count[0] (28,2) -> (29,2)
+Info:                          Sink clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_7$CCU2_COMB0.B
+Info:                          Defined in:
+Info:                               top.v:14.17-14.26
+Info:      logic  0.45  1.95 Source clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_7$CCU2_COMB0.FCO
+Info:    routing  0.00  1.95 Net clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_7$CCU2_FCI_INT (29,2) -> (29,2)
+Info:                          Sink clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_7$CCU2_COMB1.FCI
+Info:      logic  0.00  1.95 Source clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_7$CCU2_COMB1.FCO
+Info:    routing  0.00  1.95 Net clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_7_COUT (29,2) -> (29,2)
+Info:                          Sink clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_9$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               top.v:20.40-20.56
+Info:                               /home/kai/other-applications/oss-cad-suite/lib/../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               /home/kai/other-applications/oss-cad-suite/lib/../share/yosys/lattice/ccu2c_sim.vh:9.9-9.13
+Info:      logic  0.07  2.02 Source clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_9$CCU2_COMB0.FCO
+Info:    routing  0.00  2.02 Net clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_9$CCU2_FCI_INT (29,2) -> (29,2)
+Info:                          Sink clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_9$CCU2_COMB1.FCI
+Info:      logic  0.00  2.02 Source clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_9$CCU2_COMB1.FCO
+Info:    routing  0.00  2.02 Net clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_9_COUT (29,2) -> (29,2)
+Info:                          Sink clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_2$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               top.v:20.40-20.56
+Info:                               /home/kai/other-applications/oss-cad-suite/lib/../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               /home/kai/other-applications/oss-cad-suite/lib/../share/yosys/lattice/ccu2c_sim.vh:9.9-9.13
+Info:      logic  0.07  2.09 Source clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_2$CCU2_COMB0.FCO
+Info:    routing  0.00  2.09 Net clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_2$CCU2_FCI_INT (29,2) -> (29,2)
+Info:                          Sink clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_2$CCU2_COMB1.FCI
+Info:      logic  0.00  2.09 Source clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_2$CCU2_COMB1.FCO
+Info:    routing  0.00  2.09 Net clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_2_COUT (29,2) -> (30,2)
+Info:                          Sink clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_11$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               top.v:20.40-20.56
+Info:                               /home/kai/other-applications/oss-cad-suite/lib/../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               /home/kai/other-applications/oss-cad-suite/lib/../share/yosys/lattice/ccu2c_sim.vh:9.9-9.13
+Info:      logic  0.07  2.16 Source clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_11$CCU2_COMB0.FCO
+Info:    routing  0.00  2.16 Net clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_11$CCU2_FCI_INT (30,2) -> (30,2)
+Info:                          Sink clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_11$CCU2_COMB1.FCI
+Info:      logic  0.00  2.16 Source clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_11$CCU2_COMB1.FCO
+Info:    routing  0.00  2.16 Net clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_11_COUT (30,2) -> (30,2)
+Info:                          Sink clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_10$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               top.v:20.40-20.56
+Info:                               /home/kai/other-applications/oss-cad-suite/lib/../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               /home/kai/other-applications/oss-cad-suite/lib/../share/yosys/lattice/ccu2c_sim.vh:9.9-9.13
+Info:      logic  0.07  2.23 Source clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_10$CCU2_COMB0.FCO
+Info:    routing  0.00  2.23 Net clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_10$CCU2_FCI_INT (30,2) -> (30,2)
+Info:                          Sink clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_10$CCU2_COMB1.FCI
+Info:      logic  0.00  2.23 Source clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_10$CCU2_COMB1.FCO
+Info:    routing  0.00  2.23 Net clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_10_COUT (30,2) -> (30,2)
+Info:                          Sink clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_3$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               top.v:20.40-20.56
+Info:                               /home/kai/other-applications/oss-cad-suite/lib/../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               /home/kai/other-applications/oss-cad-suite/lib/../share/yosys/lattice/ccu2c_sim.vh:9.9-9.13
+Info:      logic  0.07  2.30 Source clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_3$CCU2_COMB0.FCO
+Info:    routing  0.00  2.30 Net clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_3$CCU2_FCI_INT (30,2) -> (30,2)
+Info:                          Sink clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_3$CCU2_COMB1.FCI
+Info:      logic  0.00  2.30 Source clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_3$CCU2_COMB1.FCO
+Info:    routing  0.00  2.30 Net clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_3_COUT (30,2) -> (30,2)
+Info:                          Sink clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_5$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               top.v:20.40-20.56
+Info:                               /home/kai/other-applications/oss-cad-suite/lib/../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               /home/kai/other-applications/oss-cad-suite/lib/../share/yosys/lattice/ccu2c_sim.vh:9.9-9.13
+Info:      logic  0.07  2.37 Source clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_5$CCU2_COMB0.FCO
+Info:    routing  0.00  2.37 Net clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_5$CCU2_FCI_INT (30,2) -> (30,2)
+Info:                          Sink clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_5$CCU2_COMB1.FCI
+Info:      logic  0.00  2.37 Source clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_5$CCU2_COMB1.FCO
+Info:    routing  0.00  2.37 Net clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_5_COUT (30,2) -> (31,2)
+Info:                          Sink clk_count_TRELLIS_FF_Q_DI_CCU2C_S1$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               top.v:20.40-20.56
+Info:                               /home/kai/other-applications/oss-cad-suite/lib/../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               /home/kai/other-applications/oss-cad-suite/lib/../share/yosys/lattice/ccu2c_sim.vh:9.9-9.13
+Info:      logic  0.07  2.44 Source clk_count_TRELLIS_FF_Q_DI_CCU2C_S1$CCU2_COMB0.FCO
+Info:    routing  0.00  2.44 Net clk_count_TRELLIS_FF_Q_DI_CCU2C_S1$CCU2_FCI_INT (31,2) -> (31,2)
+Info:                          Sink clk_count_TRELLIS_FF_Q_DI_CCU2C_S1$CCU2_COMB1.FCI
+Info:      logic  0.00  2.44 Source clk_count_TRELLIS_FF_Q_DI_CCU2C_S1$CCU2_COMB1.FCO
+Info:    routing  0.00  2.44 Net clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_COUT (31,2) -> (31,2)
+Info:                          Sink clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_1$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               top.v:20.40-20.56
+Info:                               /home/kai/other-applications/oss-cad-suite/lib/../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               /home/kai/other-applications/oss-cad-suite/lib/../share/yosys/lattice/ccu2c_sim.vh:9.9-9.13
+Info:      logic  0.07  2.52 Source clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_1$CCU2_COMB0.FCO
+Info:    routing  0.00  2.52 Net clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_1$CCU2_FCI_INT (31,2) -> (31,2)
+Info:                          Sink clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_1$CCU2_COMB1.FCI
+Info:      logic  0.00  2.52 Source clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_1$CCU2_COMB1.FCO
+Info:    routing  0.00  2.52 Net clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_1_COUT (31,2) -> (31,2)
+Info:                          Sink clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_8$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               top.v:20.40-20.56
+Info:                               /home/kai/other-applications/oss-cad-suite/lib/../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               /home/kai/other-applications/oss-cad-suite/lib/../share/yosys/lattice/ccu2c_sim.vh:9.9-9.13
+Info:      logic  0.07  2.59 Source clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_8$CCU2_COMB0.FCO
+Info:    routing  0.00  2.59 Net clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_8$CCU2_FCI_INT (31,2) -> (31,2)
+Info:                          Sink clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_8$CCU2_COMB1.FCI
+Info:      logic  0.00  2.59 Source clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_8$CCU2_COMB1.FCO
+Info:    routing  0.00  2.59 Net clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_8_COUT (31,2) -> (31,2)
+Info:                          Sink clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_4$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               top.v:20.40-20.56
+Info:                               /home/kai/other-applications/oss-cad-suite/lib/../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               /home/kai/other-applications/oss-cad-suite/lib/../share/yosys/lattice/ccu2c_sim.vh:9.9-9.13
+Info:      logic  0.07  2.66 Source clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_4$CCU2_COMB0.FCO
+Info:    routing  0.00  2.66 Net clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_4$CCU2_FCI_INT (31,2) -> (31,2)
+Info:                          Sink clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_4$CCU2_COMB1.FCI
+Info:      logic  0.00  2.66 Source clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_4$CCU2_COMB1.FCO
+Info:    routing  0.00  2.66 Net clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_4_COUT (31,2) -> (32,2)
+Info:                          Sink clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_6$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               top.v:20.40-20.56
+Info:                               /home/kai/other-applications/oss-cad-suite/lib/../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               /home/kai/other-applications/oss-cad-suite/lib/../share/yosys/lattice/ccu2c_sim.vh:9.9-9.13
+Info:      logic  0.07  2.73 Source clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_6$CCU2_COMB0.FCO
+Info:    routing  0.00  2.73 Net clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_6$CCU2_FCI_INT (32,2) -> (32,2)
+Info:                          Sink clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_6$CCU2_COMB1.FCI
+Info:      logic  0.00  2.73 Source clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_6$CCU2_COMB1.FCO
+Info:    routing  0.00  2.73 Net clk_count_TRELLIS_FF_Q_DI_CCU2C_S1_6_COUT (32,2) -> (32,2)
+Info:                          Sink clk_count_TRELLIS_FF_Q_DI_CCU2C_S0$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               top.v:20.40-20.56
+Info:                               /home/kai/other-applications/oss-cad-suite/lib/../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               /home/kai/other-applications/oss-cad-suite/lib/../share/yosys/lattice/ccu2c_sim.vh:9.9-9.13
+Info:      logic  0.44  3.17 Source clk_count_TRELLIS_FF_Q_DI_CCU2C_S0$CCU2_COMB0.F
+Info:    routing  0.13  3.30 Net clk_count_TRELLIS_FF_Q_DI[24] (32,2) -> (32,2)
+Info:                          Sink clk_count_TRELLIS_FF_Q_13.DI
+Info:                          Defined in:
+Info:                               top.v:20.40-20.56
+Info:                               /home/kai/other-applications/oss-cad-suite/lib/../share/yosys/lattice/arith_map_ccu2c.v:34.26-34.27
+Info:      setup  0.00  3.30 Source clk_count_TRELLIS_FF_Q_13.DI
+Info: 2.20 ns logic, 1.11 ns routing
+
+Info: Critical path report for cross-domain path '<async>' -> 'posedge $glbnet$clk$TRELLIS_IO_IN':
+Info:       type curr  total name
+Info:     source  0.00  0.00 Source button[1]$tr_io.O
+Info:    routing  1.45  1.45 Net button[1]$TRELLIS_IO_IN (15,0) -> (4,4)
+Info:                          Sink button_LUT4_D.D
+Info:                          Defined in:
+Info:                               tt_um_kaipereira_spi_slave.v:16.23-16.28
+Info:      logic  0.24  1.69 Source button_LUT4_D.F
+Info:    routing  1.41  3.10 Net button_LUT4_D_Z (4,4) -> (2,18)
+Info:                          Sink dut.cs_reg_TRELLIS_FF_Q.LSR
+Info:      setup  0.42  3.52 Source dut.cs_reg_TRELLIS_FF_Q.LSR
+Info: 0.66 ns logic, 2.86 ns routing
+
+Info: Critical path report for cross-domain path 'posedge $glbnet$clk$TRELLIS_IO_IN' -> '<async>':
+Info:       type curr  total name
+Info:   clk-to-q  0.52  0.52 Source dut.cs_reg_TRELLIS_FF_DI_Q_TRELLIS_FF_Q.Q
+Info:    routing  0.89  1.41 Net dut.cs_reg_TRELLIS_FF_DI_Q[0] (2,17) -> (2,18)
+Info:                          Sink pi_miso_LUT4_Z.C
+Info:                          Defined in:
+Info:                               /home/kai/other-applications/oss-cad-suite/lib/../share/yosys/lattice/cells_map_trellis.v:108.23-108.24
+Info:      logic  0.24  1.65 Source pi_miso_LUT4_Z.F
+Info:    routing  0.97  2.62 Net pi_miso$TRELLIS_IO_OUT (2,18) -> (0,23)
+Info:                          Sink pi_miso$tr_io.I
+Info:                          Defined in:
+Info:                               top.v:7.17-7.24
+Info: 0.76 ns logic, 1.85 ns routing
+
+Info: Critical path report for cross-domain path 'posedge $glbnet$clk_count[24]' -> '<async>':
+Info:       type curr  total name
+Info:   clk-to-q  0.52  0.52 Source led_TRELLIS_FF_Q.Q
+Info:    routing  1.40  1.93 Net led[1]$TRELLIS_IO_OUT (61,2) -> (72,2)
+Info:                          Sink led[1]$tr_io.I
+Info:                          Defined in:
+Info:                               top.v:10.23-10.26
+Info: 0.52 ns logic, 1.40 ns routing
+
+Info: Max frequency for clock     '$glbnet$clk_count[24]': 400.48 MHz (PASS at 12.00 MHz)
+Info: Max frequency for clock '$glbnet$clk$TRELLIS_IO_IN': 302.85 MHz (PASS at 50.00 MHz)
+
+Info: Max delay <async>                           -> posedge $glbnet$clk$TRELLIS_IO_IN: 3.52 ns
+Info: Max delay posedge $glbnet$clk$TRELLIS_IO_IN -> <async>                          : 2.62 ns
+Info: Max delay posedge $glbnet$clk_count[24]     -> <async>                          : 1.93 ns
+
+Info: Slack histogram:
+Info:  legend: * represents 1 endpoint(s)
+Info:          + represents [1,1) endpoint(s)
+Info: [ 16698,  19974) |************************************************************ 
+Info: [ 19974,  23250) | 
+Info: [ 23250,  26526) | 
+Info: [ 26526,  29802) | 
+Info: [ 29802,  33078) | 
+Info: [ 33078,  36354) | 
+Info: [ 36354,  39630) | 
+Info: [ 39630,  42906) | 
+Info: [ 42906,  46182) | 
+Info: [ 46182,  49458) | 
+Info: [ 49458,  52734) | 
+Info: [ 52734,  56010) | 
+Info: [ 56010,  59286) | 
+Info: [ 59286,  62562) | 
+Info: [ 62562,  65838) | 
+Info: [ 65838,  69114) | 
+Info: [ 69114,  72390) | 
+Info: [ 72390,  75666) | 
+Info: [ 75666,  78942) | 
+Info: [ 78942,  82218) |****+
+
+Info: Program finished normally.

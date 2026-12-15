@@ -20,7 +20,6 @@ module tt_um_kaipereira_spi_slave (
   wire spi_sclk; // This is the clock signal coming from the master
   wire spi_miso; // Master in, slave out
   wire spi_mosi; // Master out, slave in
-  wire reset; // Reset signal
   wire write_protect; // Prevent accidental writes by pulling low
   wire hold; // Pause communication without CS important so you don't stop the master clock or deselect the slave
 
@@ -31,7 +30,6 @@ module tt_um_kaipereira_spi_slave (
   assign uio_out[2] = spi_miso;
   assign spi_sclk = uio_in[3];
   // Not using uio_in[4], matching tinytapeout SPI pinout
-  assign reset = uio_in[5];
   assign write_protect = uio_in[6];
   assign hold = uio_in[7];
 
@@ -70,10 +68,9 @@ module tt_um_kaipereira_spi_slave (
       count <= 3'b0;
       tx_byte <= 8'b0;
       rx_byte <= 8'b0;
-    end else if (!reset) begin
+    end else if (cs_reg[1]) begin
+      // Clear when CS is high
       count <= 3'b0;
-      tx_byte <= 8'b0;
-      rx_byte <= 8'b0;
     end else begin
       if (rising_edge & !cs_reg[0]) begin
         // Shift MOSI into the byte buffer
